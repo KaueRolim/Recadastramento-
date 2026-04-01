@@ -1,0 +1,29 @@
+{
+  "Cadastrador 1": {
+    "mat": "001",
+    "ruas": [
+      "AVN AVENIDA JESUS RODRIGUES DA SILVA",
+      "AVN JOSE LOIOLA ALENCAR",
+      "AVN JOSE LOIOLA DE ALENCAR",
+      "AVN PREFEITO ELISIO ALVES DE ALENCAR",
+      "AVN SÃO FRANCISCO",
+      "AVN VICENTE A. BARBOSA"
+    ]
+  },
+  "Cadastrador 2": {
+    "mat": "002",
+    "ruas": [
+      "AVN VICENTE ALENCAR BARBOSA",
+      "PRAÇA GETULIO VARGAS",
+      "RUA 03 DE AGOSTO"
+    ]
+  },
+  "Cadastrador 3": {
+    "mat": "003",
+    "ruas": [
+      "RUA 101 - COHAB III",
+      "RUA 103 - COHAB III",
+      "RUA 13 DE JULHO"
+    ]
+  }
+}
